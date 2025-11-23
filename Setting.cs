@@ -1,0 +1,36 @@
+using BepInEx.Configuration;
+
+namespace SourceIcon;
+
+public static class Settings
+{
+  public static ConfigEntry<bool> meat;
+  public static ConfigEntry<bool> egg;
+  public static ConfigEntry<bool> milk;
+
+  public static ConfigEntry<float> zoomRate;
+
+  public static bool Meat
+  {
+    get { return meat.Value; }
+    set { meat.Value = value; }
+  }
+
+  public static bool Egg
+  {
+    get { return egg.Value; }
+    set { egg.Value = value; }
+  }
+
+  public static bool Milk
+  {
+    get { return milk.Value; }
+    set { milk.Value = value; }
+  }
+
+  public static float ZoomRate
+  {
+    get { return zoomRate.Value; }
+    set { zoomRate.Value = value; }
+  }
+}

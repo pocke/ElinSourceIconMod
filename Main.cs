@@ -1,6 +1,5 @@
 using BepInEx;
 using HarmonyLib;
-using UnityEngine;
 
 namespace SourceIcon;
 
@@ -19,6 +18,11 @@ internal class SourceIcon : BaseUnityPlugin
   public void Awake()
   {
     Instance = this;
+
+    Settings.meat = Config.Bind("Enabled", "Meat", true, new BepInEx.Configuration.ConfigDescription("Show source icon on meat items."));
+    Settings.egg = Config.Bind("Enabled", "Egg", true, new BepInEx.Configuration.ConfigDescription("Show source icon on egg items."));
+    Settings.milk = Config.Bind("Enabled", "Milk", true, new BepInEx.Configuration.ConfigDescription("Show source icon on milk items."));
+    Settings.zoomRate = Config.Bind("Settings", "ZoomRate", 0.6f, new BepInEx.Configuration.ConfigDescription("Zoom rate of the source icon.", new BepInEx.Configuration.AcceptableValueRange<float>(0.1f, 2.0f)));
 
     var harmony = new Harmony(ModInfo.Guid);
     harmony.PatchAll();

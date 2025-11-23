@@ -5,7 +5,69 @@
   <author>Masataka Pocke Kuwabara</author>
   <loadPriority>100</loadPriority>
   <version>0.23.188</version>
-  <tags></tags>
+  <tags>QoL</tags>
   <description>
+(English follows Japanese)
+
+死体や卵などに、元となったキャラクターのアイコンを表示します。
+
+死体や卵のアイコンは通常共通ですが、このMODを導入すると死体や卵の元となったキャラクターのアイコンが死体や卵の上に表示されるようになります。
+
+[h2]設定[/h2]
+
+設定ファイルは SteamLibrary\steamapps\common\Elin\BepInEx\config\me.pocke.source-icon.cfg です。
+このModをsubscribeしてからElinを一度起動するとこのファイルが生成されます。
+
+以下の設定項目で、どの種類のアイテムにアイコンを表示するかを変更できます。デフォルトでは設定可能なすべての種類でアイコンを表示します。
+
+[h3]Enabled.Meat[/h3]
+
+死体・霜降り肉・だったものにアイコンを表示します。
+
+[h3]Enabled.Egg[/h3]
+
+卵・有精卵にアイコンを表示します。
+
+[h3]Enabled.Milk[/h3]
+
+乳にアイコンを表示します。
+
+[h3]Settings.ZoomRate[/h3]
+
+追加表示するアイコンの拡大率を設定します。デフォルトは0.6です。
+
+[hr][/hr]
+
+Add source character icons to corpses, eggs, and so on.
+
+By default, the icons are common for corpses and eggs, but with this mod installed, the icon of the character from which the corpse or egg originated will be displayed on top of the corpse or egg.
+
+[h2]Settings[/h2]
+
+The configuration file is located at SteamLibrary\steamapps\common\Elin\BepInEx\config\me.pocke.source-icon.cfg.
+This file will be generated when you start Elin once after subscribing to this mod.
+
+You can change which types of items to display icons on with the following settings. By default, icons are displayed for all configurable types.
+
+[h3]Enabled.Meat[/h3]
+
+Display icons on corpses, marbled meat, and "what once was".
+
+[h3]Enabled.Egg[/h3]
+
+Display icons on eggs and fertilized eggs.
+
+[h3]Enabled.Milk[/h3]
+
+Display icons on milk.
+
+[h3]Settings.ZoomRate[/h3]
+
+Set the zoom rate of the additional icon. The default is 0.6.
+
+[hr][/hr]
+
+
+
   </description>
 </Meta>
