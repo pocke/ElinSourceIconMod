@@ -19,9 +19,12 @@ internal class SourceIcon : BaseUnityPlugin
   {
     Instance = this;
 
-    Settings.meat = Config.Bind("Enabled", "Meat", true, new BepInEx.Configuration.ConfigDescription("Show source icon on meat items."));
-    Settings.egg = Config.Bind("Enabled", "Egg", true, new BepInEx.Configuration.ConfigDescription("Show source icon on egg items."));
-    Settings.milk = Config.Bind("Enabled", "Milk", true, new BepInEx.Configuration.ConfigDescription("Show source icon on milk items."));
+    Settings.meat = Config.Bind("Enabled", "Meat", true, new BepInEx.Configuration.ConfigDescription("Show source icon on meats."));
+    Settings.egg = Config.Bind("Enabled", "Egg", true, new BepInEx.Configuration.ConfigDescription("Show source icon on eggs."));
+    Settings.milk = Config.Bind("Enabled", "Milk", true, new BepInEx.Configuration.ConfigDescription("Show source icon on milks."));
+    Settings.naughtyBook = Config.Bind("Enabled", "NaughtyBook", true, new BepInEx.Configuration.ConfigDescription("Show source icon on naughty books."));
+    Settings.gene = Config.Bind("Enabled", "Gene", true, new BepInEx.Configuration.ConfigDescription("Show source icon on genes."));
+
     Settings.zoomRate = Config.Bind("Settings", "ZoomRate", 0.6f, new BepInEx.Configuration.ConfigDescription("Zoom rate of the source icon.", new BepInEx.Configuration.AcceptableValueRange<float>(0.1f, 2.0f)));
 
     var harmony = new Harmony(ModInfo.Guid);

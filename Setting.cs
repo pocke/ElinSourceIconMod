@@ -7,6 +7,8 @@ public static class Settings
   public static ConfigEntry<bool> meat;
   public static ConfigEntry<bool> egg;
   public static ConfigEntry<bool> milk;
+  public static ConfigEntry<bool> naughtyBook;
+  public static ConfigEntry<bool> gene;
 
   public static ConfigEntry<float> zoomRate;
 
@@ -27,10 +29,21 @@ public static class Settings
     get { return milk.Value; }
     set { milk.Value = value; }
   }
+  public static bool NaughtyBook
+  {
+    get { return naughtyBook.Value; }
+    set { naughtyBook.Value = value; }
+  }
 
   public static float ZoomRate
   {
     get { return zoomRate.Value; }
     set { zoomRate.Value = value; }
+  }
+
+  public static bool Gene
+  {
+    get { return gene.Value; }
+    set { gene.Value = value; }
   }
 }

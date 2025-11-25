@@ -32,6 +32,14 @@
 
 乳にアイコンを表示します。
 
+[h3]Enabled.NaughtyBook[/h3]
+
+危ない本にアイコンを表示します。
+
+[h3]Enabled.Gene[/h3]
+
+遺伝子にアイコンを表示します。
+
 [h3]Settings.ZoomRate[/h3]
 
 追加表示するアイコンの拡大率を設定します。デフォルトは0.6です。
@@ -60,6 +68,14 @@ Display icons on eggs and fertilized eggs.
 [h3]Enabled.Milk[/h3]
 
 Display icons on milk.
+
+[h3]Enabled.NaughtyBook[/h3]
+
+Display icons on naughty books.
+
+[h3]Enabled.Gene[/h3]
+
+Display icons on genes.
 
 [h3]Settings.ZoomRate[/h3]
 
