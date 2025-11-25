@@ -5,7 +5,7 @@ using UnityEngine.UI;
 namespace SourceIcon;
 
 [HarmonyPatch]
-public static class FoodOriginPatch
+public static class SourceIconPatch
 {
   // This method is copied from TraitFigure.cs and modified
   [HarmonyPostfix, HarmonyPatch(typeof(Trait), nameof(Trait.OnSetCardGrid))]
