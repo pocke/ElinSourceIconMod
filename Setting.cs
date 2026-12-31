@@ -9,6 +9,7 @@ public static class Settings
   public static ConfigEntry<bool> milk;
   public static ConfigEntry<bool> naughtyBook;
   public static ConfigEntry<bool> gene;
+  public static ConfigEntry<bool> shrine;
 
   public static ConfigEntry<float> zoomRate;
 
@@ -45,5 +46,11 @@ public static class Settings
   {
     get { return gene.Value; }
     set { gene.Value = value; }
+  }
+
+  public static bool Shrine
+  {
+    get { return shrine.Value; }
+    set { shrine.Value = value; }
   }
 }
