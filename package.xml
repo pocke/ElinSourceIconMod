@@ -12,6 +12,7 @@
 死体や卵などに、元となったキャラクターのアイコンを表示します。
 
 死体や卵のアイコンは通常共通ですが、このMODを導入すると死体や卵の元となったキャラクターのアイコンが死体や卵の上に表示されるようになります。
+また、使用前の槌の祠には、変化先の素材の色を付けた槌のアイコンを表示します。
 
 [h2]設定[/h2]
 
@@ -40,6 +41,10 @@
 
 遺伝子にアイコンを表示します。
 
+[h3]Enabled.Shrine[/h3]
+
+使用前の槌の祠に、変化先の素材の色を付けた槌のアイコンを表示します。
+
 [h3]Settings.ZoomRate[/h3]
 
 追加表示するアイコンの拡大率を設定します。デフォルトは0.6です。
@@ -49,6 +54,7 @@
 Add source character icons to corpses, eggs, and so on.
 
 By default, the icons are common for corpses and eggs, but with this mod installed, the icon of the character from which the corpse or egg originated will be displayed on top of the corpse or egg.
+It also displays a hammer in the color of the new material on unused shrines that change the material of an item.
 
 [h2]Settings[/h2]
 
@@ -76,6 +82,10 @@ Display icons on naughty books.
 [h3]Enabled.Gene[/h3]
 
 Display icons on genes.
+
+[h3]Enabled.Shrine[/h3]
+
+Display a hammer in the color of the new material on unused shrines that change the material of an item.
 
 [h3]Settings.ZoomRate[/h3]
 
