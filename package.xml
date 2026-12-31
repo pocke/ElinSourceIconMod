@@ -12,7 +12,7 @@
 死体や卵などに、元となったキャラクターのアイコンを表示します。
 
 死体や卵のアイコンは通常共通ですが、このMODを導入すると死体や卵の元となったキャラクターのアイコンが死体や卵の上に表示されるようになります。
-また、使用前の祠には、祠の種類を表すアイコンを表示します。
+また、祠の種類を表すアイコンも表示します。
 
 [h2]設定[/h2]
 
@@ -43,7 +43,7 @@
 
 [h3]Enabled.Shrine[/h3]
 
-使用前の祠に、設置したときに台座の上に出る絵を表示します。槌の祠は変化先の素材の色、堅牢の祠は効果が強いものが金、通常のものが花崗岩の色になります。ほかの祠の絵には素材の色を付けません。物の祠は、ゲームに絵がないため何も表示しません。
+祠の種類に応じたアイコンを表示します。
 
 [h3]Settings.ZoomRate[/h3]
 
@@ -54,7 +54,7 @@
 Add source character icons to corpses, eggs, and so on.
 
 By default, the icons are common for corpses and eggs, but with this mod installed, the icon of the character from which the corpse or egg originated will be displayed on top of the corpse or egg.
-It also displays an icon for the type of the shrine on unused shrines.
+It also displays icons representing the types of shrines.
 
 [h2]Settings[/h2]
 
@@ -85,7 +85,7 @@ Display icons on genes.
 
 [h3]Enabled.Shrine[/h3]
 
-Display the picture that appears above an installed shrine on the icons of unused shrines. The picture of the Hammer shrine has the color of the new material. The picture of the Armor shrine is gold if its effect is the stronger one, and granite otherwise. The other pictures are not colored by the material. Nothing is displayed on the Thing shrine, because the game has no picture for it.
+Display icons on shrines according to their type.
 
 [h3]Settings.ZoomRate[/h3]
 
