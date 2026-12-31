@@ -9,6 +9,15 @@ public static class ShrinePatch
 {
   private const string AttachId = ModInfo.Guid + "/shrine";
 
+  // 32px, the size on an installed shrine, at the default ZoomRate of 0.6.
+  private const float HammerSize = 32f / 0.6f;
+
+  // An installed shrine has the hammer 7px above the center of its picture,
+  // but there is not enough room for that in the slot.
+  private const float HammerOffsetY = 3f;
+
+  private const float ShrineOffsetY = -4f;
+
   private static Sprite hammerSprite;
 
   [HarmonyPostfix, HarmonyPatch(typeof(Trait), nameof(Trait.OnSetCardGrid))]
@@ -41,9 +50,14 @@ public static class ShrinePatch
     image.color = color;
 
     var rect = image.rectTransform;
-    rect.pivot = new Vector2(0.5f, 0.5f);
-    rect.anchoredPosition = Vector2.zero;
+    rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0.5f, 0.5f);
+    rect.sizeDelta = new Vector2(HammerSize, HammerSize);
     rect.localScale = new Vector3(Settings.ZoomRate, Settings.ZoomRate, 1f);
+
+    var icon = b.icon.rectTransform;
+    // RenderRow.SetImage sets the pivot again for the next item in the slot, but not the position.
+    icon.pivot -= new Vector2(0f, ShrineOffsetY / icon.rect.height);
+    rect.position = icon.TransformPoint(icon.rect.center + new Vector2(0f, HammerOffsetY));
   }
 
   // The picture that TraitShrine.OnRenderExtra draws on an installed shrine.
