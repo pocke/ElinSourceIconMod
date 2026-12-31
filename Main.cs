@@ -24,7 +24,7 @@ internal class SourceIcon : BaseUnityPlugin
     Settings.milk = Config.Bind("Enabled", "Milk", true, new BepInEx.Configuration.ConfigDescription("Show source icon on milks."));
     Settings.naughtyBook = Config.Bind("Enabled", "NaughtyBook", true, new BepInEx.Configuration.ConfigDescription("Show source icon on naughty books."));
     Settings.gene = Config.Bind("Enabled", "Gene", true, new BepInEx.Configuration.ConfigDescription("Show source icon on genes."));
-    Settings.shrine = Config.Bind("Enabled", "Shrine", true, new BepInEx.Configuration.ConfigDescription("Show the hammer in the color of the material on shrines that change the material of an item."));
+    Settings.shrine = Config.Bind("Enabled", "Shrine", true, new BepInEx.Configuration.ConfigDescription("Show the symbol of the shrine on unused shrines."));
 
     Settings.zoomRate = Config.Bind("Settings", "ZoomRate", 0.6f, new BepInEx.Configuration.ConfigDescription("Zoom rate of the source icon.", new BepInEx.Configuration.AcceptableValueRange<float>(0.1f, 2.0f)));
 
